@@ -5,7 +5,7 @@
       <meta charset="utf-8">
       <meta http-equiv="X-UA-Compatible" content="IE=edge">
       <!-- mobile metas -->
-      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
       <!-- site metas -->
       <title>sbs</title>
       <meta name="keywords" content="">
@@ -18,7 +18,7 @@
       <!-- Responsive-->
       <link rel="stylesheet" href="css/responsive.css">
       <!-- fevicon -->
-      <link rel="icon" href="images/fevicon.png" type="image/gif" />
+      <link rel="icon" href="images/fevicon.png" type="image/png">
       <!-- Tweaks for older IEs-->
       <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
       <!--[if lt IE 9]>
@@ -29,24 +29,24 @@
    <body class="main-layout inner_page">
       <!-- loader  -->
       <div class="loader_bg">
-         <div class="loader"><img src="images/loading.gif" alt="#"/></div>
+         <div class="loader"><img src="images/loading.gif" alt="Loading"></div>
       </div>
       <!-- end loader -->
       <!-- header -->
-      <div class="header">
+      <header class="header">
          <div class="container-fluid">
             <div class="row d_flex">
-               <div class=" col-md-2 col-sm-3 col logo_section">
+               <div class="col-md-2 col-sm-3 col logo_section">
                   <div class="full">
                      <div class="center-desk">
                         <div class="logo">
-                           <a href="index.html"><img src="images/logo.png" alt="#" /></a>
+                           <a href="index.html"><img src="images/logo.png" alt="Logo"></a>
                         </div>
                      </div>
                   </div>
                </div>
                <div class="col-md-8 col-sm-12">
-                  <nav class="navigation navbar navbar-expand-md navbar-dark ">
+                  <nav class="navigation navbar navbar-expand-md navbar-dark">
                      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample04" aria-controls="navbarsExample04" aria-expanded="false" aria-label="Toggle navigation">
                      <span class="navbar-toggler-icon"></span>
                      </button>
@@ -58,11 +58,11 @@
                            <li class="nav-item">
                               <a class="nav-link" href="about.html">About</a>
                            </li>
-                           <li class="nav-item dropdown" id="coachesDropdown">
+                           <li class="nav-item dropdown active" id="coachesDropdown">
                               <a class="nav-link dropdown-toggle" href="c1.html" id="coachesMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Coaches</a>
                               <div class="dropdown-menu" aria-labelledby="coachesMenuLink">
-                                 <a class="dropdown-item active" href="coach1.html">Erling Homes</a>
-                                 <a class="dropdown-item" href="coach2.html">Lana Crown</a>
+                                 <a class="dropdown-item" href="coach1.html">Erling Homes</a>
+                                 <a class="dropdown-item active" href="coach2.html">Lana Crown</a>
                                  <a class="dropdown-item" href="coach3.html">Yuk Jin-seo</a>
                                  <a class="dropdown-item" href="coach4.html">Hazel Martin</a>
                               </div>
@@ -82,35 +82,32 @@
                </div>
                <div class="col-md-2">
                   <ul class="email text_align_right">
-                     <li class="d_none"><a href="Javascript:void(0)"><i class="fa fa-user" aria-hidden="true"></i></a></li>
-                     <li class="d_none"> <a href="Javascript:void(0)"><i class="fa fa-search" style="cursor: pointer;" aria-hidden="true"></i></a> </li>
+                     <li class="d_none"><a href="javascript:void(0)"><i class="fa fa-user" aria-hidden="true"></i></a></li>
+                     <li class="d_none"><a href="javascript:void(0)"><i class="fa fa-search" style="cursor: pointer;" aria-hidden="true"></i></a></li>
                   </ul>
                </div>
             </div>
          </div>
-      </div>
-      <script>
-         document.getElementById('coachesMenuLink').addEventListener('dblclick', function() {window.location.href = this.getAttribute('href');});
-      </script>
+      </header>
       <!-- end header inner -->
       <!-- shop -->
-      <div class="shop">
+      <section class="shop">
          <div class="container-fluid">
             <div class="row d_flex d_grid">
                <div class="col-md-7">
-                  <div class="shop_img text_align_center" data-aos="fade-right">
-                     <figure><img class="img_responsive" src="images/c1.png" alt="#"/></figure>
+                  <div class="shop_img text_align_center">
+                     <figure><img class="img_responsive" src="images/c2.png" alt="Lana Crown"></figure>
                   </div>
                </div>
                <div class="col-md-5 order_1_mobile">
-                  <div class="titlepage text_align_left ">
-                     <h2>Erling Homes </h2>
+                  <div class="titlepage text_align_left">
+                     <h2>Lana Crown</h2>
                      <ul>
-                        <li>I am a licensed coach and privately teach groups and individuals ages 3 to 18 years. I teach all levels from beginning to intermediate to advanced. My emphasis is on teaching the fundamentals of playing soccer as well as advanced tactics. With me, students will learn how to play soccer safely with physical control so that they will build confidence. Students will also learn the rules and regulations of playing soccer. I am very patient and kind to my students and I am always on time. My goal is to bring out the absolute best from their potential.</li>
+                        <li>I am a licensed coach and privately teach groups and individuals ages 4 to 6 years. I teach all levels from beginning to intermediate. My emphasis is on teaching the fundamentals of playing soccer as well as advanced tactics. With me, students will learn how to play soccer safely with physical control so that they will build confidence. Students will also learn the rules and regulations of playing soccer. I am very patient and kind to my students and I am always on time. My goal is to bring out the absolute best from their potential.</li>
                      </ul>
                      <h1>Qualifications</h1>
                      <ul>
-                        <li>I have over 25 years of experience in professional sports, having played a major role in professional soccer with a well-known track record for leadership and commitment to this sport. My 17 years of coaching experience to students ranging from elementary to high school to undergraduate age groups is well recognized and respected by my students and peers.</li>
+                        <li>I have over 10 years of experience in professional sports, having played a major role in professional soccer with a well-known track record for leadership and commitment to this sport. My 5 years of coaching experience to students ranging from elementary to high school to undergraduate age groups is well recognized and respected by my students and peers.</li>
                      </ul>
                      <h4>- Former professional Soccer player</h4>
                      <h4>- California Soccer Association Coaching Certificate</h4>
@@ -119,21 +116,20 @@
                </div>
             </div>
          </div>
-      </div>
+      </section>
       <!-- end shop -->
-      <!--  footer -->
+      <!-- footer -->
       <footer>
          <div class="footer">
             <div class="container">
                <div class="row">
-                  <div class="col-md-4 ">
+                  <div class="col-md-4">
                      <div class="infoma">
                         <h3>Contact Us</h3>
                         <ul class="conta">
-                           <li><i class="fa fa-map-marker" aria-hidden="true"></i>4700 College Oak Drive Sacramento, CA 95841 
-                           </li>
+                           <li><i class="fa fa-map-marker" aria-hidden="true"></i>4700 College Oak Drive Sacramento, CA 95841</li>
                            <li><i class="fa fa-phone" aria-hidden="true"></i>Call: 987-543-1212</li>
-                           <li> <i class="fa fa-envelope" aria-hidden="true"></i><a href="Javascript:void(0)"> flashsoccercamps@gmail.com</a></li>
+                           <li><i class="fa fa-envelope" aria-hidden="true"></i><a href="mailto:flashsoccercamps@gmail.com">flashsoccercamps@gmail.com</a></li>
                         </ul>
                      </div>
                   </div>
@@ -144,13 +140,14 @@
                               <h3>Newsletter</h3>
                               <form class="form_subscri">
                                  <div class="row">
-                                    <div class="col-md-12">
+                                    <div class="col-md-4">
+                                       <input class="newsl" placeholder="Enter your email" type="email" name="email">
                                     </div>
                                     <div class="col-md-4">
-                                       <input class="newsl" placeholder="Enter your email" type="text" name="Enter your email">
+                                       <input class="newsl" placeholder="Confirm your email" type="email" name="confirm_email">
                                     </div>
                                     <div class="col-md-4">
-                                       <button class="subsci_btn">subscribe</button>
+                                       <button class="subsci_btn" type="submit">subscribe</button>
                                     </div>
                                  </div>
                               </form>
@@ -171,10 +168,10 @@
                         <div class="col-md-3">
                            <div class="infoma text_align_left">
                               <ul class="social_icon">
-                                 <li><a href="Javascript:void(0)"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
-                                 <li><a href="Javascript:void(0)"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
-                                 <li><a href="Javascript:void(0)"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a></li>
-                                 <li><a href="Javascript:void(0)"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                                 <li><a href="javascript:void(0)"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                                 <li><a href="javascript:void(0)"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                                 <li><a href="javascript:void(0)"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a></li>
+                                 <li><a href="javascript:void(0)"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
                               </ul>
                            </div>
                         </div>
@@ -186,7 +183,7 @@
                <div class="container">
                   <div class="row">
                      <div class="col-md-12">
-                        <p>© 2020 All Rights Reserved. Design by <a href="https://html.design/"> Free html Templates</a></p>
+                        <p>© 2020 All Rights Reserved. Design by <a href="https://html.design/">Free html Templates</a></p>
                      </div>
                   </div>
                </div>
@@ -197,8 +194,17 @@
       <!-- Javascript files-->
       <script src="js/jquery.min.js"></script>
       <script src="js/bootstrap.bundle.min.js"></script>
-      <script src="js/jquery-3.0.0.min.js"></script>
       <!-- sidebar -->
       <script src="js/custom.js"></script>
+      <script>
+         document.addEventListener("DOMContentLoaded", function () {
+            var coachesLink = document.getElementById("coachesMenuLink");
+            if (coachesLink) {
+               coachesLink.addEventListener("dblclick", function () {
+                  window.location.href = this.getAttribute("href");
+               });
+            }
+         });
+      </script>
    </body>
 </html>
