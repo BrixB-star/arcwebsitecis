@@ -6,6 +6,7 @@
       <meta http-equiv="X-UA-Compatible" content="IE=edge">
       <!-- mobile metas -->
       <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta name="viewport" content="initial-scale=1, maximum-scale=1">
       <!-- site metas -->
       <title>sbs</title>
       <meta name="keywords" content="">
@@ -59,16 +60,13 @@
                               <a class="nav-link" href="about.html">About</a>
                            </li>
                            <li class="nav-item dropdown" id="coachesDropdown">
-                              <a class="nav-link dropdown-toggle" href="#" id="coachesMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Coaches</a>
+                              <a class="nav-link dropdown-toggle" href="c1.html" id="coachesMenuLink" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Coaches</a>
                               <div class="dropdown-menu" aria-labelledby="coachesMenuLink">
-                                 <a class="dropdown-item" href="c1.html">All Coaches</a>
-                                 <div class="dropdown-divider"></div>
                                  <a class="dropdown-item active" href="coach1.html">Erling Homes</a>
                                  <a class="dropdown-item" href="coach2.html">Lana Crown</a>
                                  <a class="dropdown-item" href="coach3.html">Yuk Jin-seo</a>
                                  <a class="dropdown-item" href="coach4.html">Hazel Martin</a>
                               </div>
-                           </li>
                            <li class="nav-item">
                               <a class="nav-link" href="skating.html">Schedule</a>
                            </li>
@@ -91,6 +89,9 @@
             </div>
          </div>
       </div>
+      <script>
+         document.getElementById('coachesMenuLink').addEventListener('dblclick', function() {window.location.href = this.getAttribute('href');});
+      </script>
       <!-- end header inner -->
       <!-- shop -->
       <div class="shop">
@@ -149,6 +150,9 @@
                                        <input class="newsl" placeholder="Enter your email" type="text" name="Enter your email">
                                     </div>
                                     <div class="col-md-4">
+                                       <input class="newsl" placeholder="Enter your email" type="text" name="Enter your email">
+                                    </div>
+                                    <div class="col-md-4">
                                        <button class="subsci_btn">subscribe</button>
                                     </div>
                                  </div>
@@ -196,7 +200,11 @@
       <!-- Javascript files-->
       <script src="js/jquery.min.js"></script>
       <script src="js/bootstrap.bundle.min.js"></script>
+      <script src="js/jquery-3.0.0.min.js"></script>
       <!-- sidebar -->
       <script src="js/custom.js"></script>
+      <script>
+         AOS.init();
+      </script>
    </body>
 </html>
